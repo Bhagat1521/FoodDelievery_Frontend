@@ -1,0 +1,64 @@
+{
+  "mainDishes": [
+    {
+      "id": "fried-rice-01",
+      "name": "Fried Rice",
+      "image": "fried_rice.jpg",
+      "price": 115,
+      "description": "A delicious stir-fry of rice, mixed vegetables, and savory sauces, cooked to perfection.",
+      "category": "Main Dishes",
+      "rating": 4.7,
+      "reviewCount": 154
+    },
+    {
+      "id": "jollof-rice-01",
+      "name": "Jollof Rice",
+      "image": "jollof_rice.jpg",
+      "price": 125,
+      "description": "A classic West African one-pot rice dish, rich in flavor with tomatoes, peppers, and spices.",
+      "category": "Main Dishes",
+      "rating": 4.8,
+      "reviewCount": 210
+    },
+    {
+      "id": "white-rice-01",
+      "name": "White Rice",
+      "image": "white_rice.png",
+      "price": 90,
+      "description": "Perfectly steamed white rice, a versatile and healthy side for any main course or stew.",
+      "category": "Main Dishes",
+      "rating": 4.5,
+      "reviewCount": 98
+    },
+    {
+      "id": "pasta-rigatoni-01",
+      "name": "Pasta Rigatoni",
+      "image": "pasta_rigatoni.jpg",
+      "price": 140,
+      "description": "Rigatoni pasta tossed in a hearty tomato and vegetable sauce, seasoned with classic Italian herbs.",
+      "category": "Main Dishes",
+      "rating": 4.6,
+      "reviewCount": 132
+    },
+    {
+      "id": "amala-01",
+      "name": "Amala",
+      "image": "amala.png",
+      "price": 100,
+      "description": "A traditional Nigerian swallow made from yam flour, often served with a variety of rich soups like Ewedu or Gbegiri.",
+      "category": "Main Dishes",
+      "rating": 4.9,
+      "reviewCount": 189
+    },
+    {
+      "id": "butterfly-pasta-01",
+      "name": "Butterfly Pasta",
+      "image": "butterfly_pasta.jpg",
+      "price": 135,
+      "description": "Farfalle pasta, also known as butterfly pasta, combined with a colorful mix of vegetables and a light, flavorful sauce.",
+      "category": "Main Dishes",
+      "rating": 4.4,
+      "reviewCount": 78
+    }
+  ]
+}
