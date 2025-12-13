@@ -295,6 +295,7 @@ import UptoFifty from './component/Offers/UptoFifty'
 import UptoSeventyFive from './component/Offers/UptoSeventyFive'
 import { WishlistProvider } from './component/WishlistContext';
 import WishList from './component/WishList';
+import SingleProduct from './component/SingleProduct'
 
 // ------------------ Navigation ------------------
 const Stack = createStackNavigator();
@@ -333,6 +334,7 @@ function MainStack() {
       <Stack.Screen name="PastaRigatoni" component={PastaRigatoni} />
       <Stack.Screen name="Amala" component={Amala} />
       <Stack.Screen name="ButterFlyPasta" component={ButterFlyPasta} />
+      <Stack.Screen name="SingleProduct" component={SingleProduct} />
       <Stack.Screen name="BeefBurger" component={BeefBurger} />
       <Stack.Screen name="Shawarma" component={Shawarma} />
       <Stack.Screen name="Pizza" component={Pizza} />
